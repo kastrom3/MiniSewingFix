@@ -1,0 +1,18 @@
+[
+	{
+		"file": "game:itemtypes/resource/sewingkit",
+		"op": "add",
+		"path": "/",
+		"value": { "class": "ItemClothingRepairKit" }
+	},
+	{
+		"file": "game:itemtypes/resource/sewingkit",
+		"op": "replace",
+		"path": "/attributes",
+		"value": {
+			"clothingRepairStrength": 0.3,
+			"displaycaseable": true,
+			"shelvable": true
+		}
+	}
+]

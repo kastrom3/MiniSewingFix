@@ -1,0 +1,19 @@
+[
+	{
+		"file": "game:recipes/grid/sewingkit",
+		"op": "remove",
+		"path": "/requiresTrait"
+	},
+	{
+		"file": "butchering:recipes/grid/sewingkitbone",
+		"op": "remove",
+		"path": "/0/requiresTrait",
+		"DependsOn": [ { "modid": "butchering" } ]
+	},
+	{
+		"file": "butchering:recipes/grid/sewingkitbone",
+		"op": "remove",
+		"path": "/1/requiresTrait",
+		"DependsOn": [ { "modid": "butchering" } ]
+	}
+]

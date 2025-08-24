@@ -1,0 +1,13 @@
+{
+    "type": "code",
+    "modid": "minisewingfix",
+    "name": "Mini Sewing Fix",
+    "authors": [
+        "Kastrom3"
+    ],
+    "description": "Reworks the use of Sewing kit",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.20.12"
+    }
+}
