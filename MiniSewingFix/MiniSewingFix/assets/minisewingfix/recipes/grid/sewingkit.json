@@ -1,0 +1,21 @@
+[
+	{
+		"ingredientPattern": "FFS,FF_",
+		"ingredients": {
+			"F": { "type": "item", "code": "game:flaxtwine" },
+			"S": { "type": "item", "code": "minisewingfix:needle-*", "name": "material" }
+		},
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "minisewingfix:sewingkit-{material}"  }
+	},
+	{
+		"ingredientPattern": "S",
+		"ingredients": {
+			"S": { "type": "item", "code": "game:sewingkit" }
+		},
+		"width": 1,
+		"height": 1,
+		"output": { "type": "item", "code": "minisewingfix:sewingkit-iron"  }
+	}
+]

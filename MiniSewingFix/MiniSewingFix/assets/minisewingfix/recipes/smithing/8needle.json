@@ -1,0 +1,14 @@
+{
+	"ingredient": { "type": "item", "code": "game:ingot-*", "name": "metal", "allowedVariants": ["tinbronze", "bismuthbronze", "blackbronze", "iron", "meteoriciron", "steel"] },
+	"pattern": [[
+		"#_#_#_#_",
+		"#_#_#_#_",
+		"#_#_#_#_",
+		"________",
+		"#_#_#_#_",
+		"#_#_#_#_",
+		"#_#_#_#_"
+	]],
+	"name": "8 Needle",
+	"output": { "type": "item", "code": "minisewingfix:needle-{metal}", "stacksize": 8  }
+}

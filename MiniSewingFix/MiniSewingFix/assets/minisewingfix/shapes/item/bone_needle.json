@@ -1,0 +1,94 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+	"textures": {
+		"bone": "game:block/creature/bone"
+	},
+	"elements": [
+		{
+			"name": "Cube2",
+			"from": [ 7.5, 8.0, 7.5 ],
+			"to": [ 8.5, 13.0, 8.5 ],
+			"rotationOrigin": [ 8.0, 1.0, 8.0 ],
+			"faces": {
+				"north": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 5.0 ] },
+				"east": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 5.0 ] },
+				"south": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 5.0 ] },
+				"west": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 5.0 ] },
+				"up": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] }
+			},
+			"children": [
+				{
+					"name": "Cube3",
+					"from": [ 0.0, -6.0, -1.0 ],
+					"to": [ 1.0, -5.0, 2.0 ],
+					"rotationOrigin": [ 0.0, -6.0, -1.0 ],
+					"faces": {
+						"north": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"east": { "texture": "#bone", "uv": [ 0.0, 0.0, 3.0, 1.0 ] },
+						"south": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"west": { "texture": "#bone", "uv": [ 0.0, 0.0, 3.0, 1.0 ] },
+						"up": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 3.0 ] }
+					}
+				},
+				{
+					"name": "Cube4",
+					"from": [ 0.0, -8.0, -1.0 ],
+					"to": [ 1.0, -7.0, 2.0 ],
+					"rotationOrigin": [ 0.0, -8.0, -1.0 ],
+					"faces": {
+						"north": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"east": { "texture": "#bone", "uv": [ 0.0, 0.0, 3.0, 1.0 ] },
+						"south": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"west": { "texture": "#bone", "uv": [ 0.0, 0.0, 3.0, 1.0 ] },
+						"up": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 3.0 ] },
+						"down": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 3.0 ] }
+					}
+				},
+				{
+					"name": "Cube5",
+					"from": [ 0.0, -7.0, -1.0 ],
+					"to": [ 1.0, -6.0, 0.0 ],
+					"rotationOrigin": [ 0.0, -7.0, -1.0 ],
+					"faces": {
+						"north": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"east": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"south": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"west": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] }
+					}
+				},
+				{
+					"name": "Cube6",
+					"from": [ 0.0, -7.0, 1.0 ],
+					"to": [ 1.0, -6.0, 2.0 ],
+					"rotationOrigin": [ 0.0, -7.0, 1.0 ],
+					"faces": {
+						"north": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"east": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"south": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] },
+						"west": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 1.0 ] }
+					}
+				},
+				{
+					"name": "Cube7",
+					"from": [ -0.1, -6.0, -0.5 ],
+					"to": [ 1.1, 0.0, 1.5 ],
+					"rotationOrigin": [ -1.0, -6.0, -1.0 ],
+					"faces": {
+						"north": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 6.0 ] },
+						"east": { "texture": "#bone", "uv": [ 0.0, 0.0, 2.0, 6.0 ] },
+						"south": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 6.0 ] },
+						"west": { "texture": "#bone", "uv": [ 0.0, 0.0, 2.0, 6.0 ] },
+						"up": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 2.0 ] },
+						"down": { "texture": "#bone", "uv": [ 0.0, 0.0, 1.0, 2.0 ] }
+					}
+				}
+			]
+		}
+	]}

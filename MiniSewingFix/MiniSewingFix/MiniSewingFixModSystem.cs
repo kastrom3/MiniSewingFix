@@ -1,36 +1,53 @@
 ﻿using Vintagestory.API.Common;
 using Vintagestory.GameContent;
 using HarmonyLib;
+using Vintagestory.API.Server;
+using Vintagestory.API.Client;
 
 namespace MiniSewingFix
 {
     public class MiniSewingFixMod : ModSystem
     {
-        public static MiniSewingFixMod Instance { get; private set; }
-        public ICoreAPI Api { get; private set; }
 
-        private Harmony _harmony;
+        ICoreAPI api;
+        ICoreClientAPI capi;
+        ICoreServerAPI sapi;
+
+        public const string patchName = "com.kastrom3.minisewingfix";
+
+        Harmony harmony;
 
         public override void Start(ICoreAPI api)
         {
             base.Start(api);
-            Instance = this;
-            Api = api;
+
+            this.api = api;
 
             // Устанавливаем API для патча
             ItemWearable_TryMergeStacks_Patch.Api = api;
 
-            _harmony = new Harmony("com.yourname.minisewingfix");
-            _harmony.PatchAll();
-            api.Logger.Notification("MiniSewingFix loaded - Repair limits applied");
+            harmony = new(patchName);
+            harmony.PatchAll();
+        }
+
+        public override void StartServerSide(ICoreServerAPI api)
+        {
+            base.StartServerSide(api);
+
+            sapi = api;
+        }
+
+        public override void StartClientSide(ICoreClientAPI api)
+        {
+            base.StartClientSide(api);
+
+            capi = api;
         }
 
         public override void Dispose()
         {
-            _harmony?.UnpatchAll();
-            Instance = null;
-            Api = null;
             base.Dispose();
+            harmony.UnpatchAll(patchName);
         }
     }
 }

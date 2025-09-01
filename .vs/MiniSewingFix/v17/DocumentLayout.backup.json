@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\Users\\Kastrom\\source\\repos\\MiniSewingFix\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{731BECED-F086-4BE1-8DED-95AE1532871E}|MiniSewingFix\\MiniSewingFix\\MiniSewingFix.csproj|d:\\users\\kastrom\\source\\repos\\minisewingfix\\minisewingfix\\minisewingfix\\assets\\minisewingfix\\patches\\sewingkit_recipe.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{731BECED-F086-4BE1-8DED-95AE1532871E}|MiniSewingFix\\MiniSewingFix\\MiniSewingFix.csproj|solutionrelative:minisewingfix\\minisewingfix\\assets\\minisewingfix\\patches\\sewingkit_recipe.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{731BECED-F086-4BE1-8DED-95AE1532871E}|MiniSewingFix\\MiniSewingFix\\MiniSewingFix.csproj|d:\\users\\kastrom\\source\\repos\\minisewingfix\\minisewingfix\\minisewingfix\\modinfo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{731BECED-F086-4BE1-8DED-95AE1532871E}|MiniSewingFix\\MiniSewingFix\\MiniSewingFix.csproj|solutionrelative:minisewingfix\\minisewingfix\\modinfo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
@@ -27,14 +31,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "sewingkit_recipe.json",
+              "DocumentMoniker": "D:\\Users\\Kastrom\\source\\repos\\MiniSewingFix\\MiniSewingFix\\MiniSewingFix\\assets\\minisewingfix\\patches\\sewingkit_recipe.json",
+              "RelativeDocumentMoniker": "MiniSewingFix\\MiniSewingFix\\assets\\minisewingfix\\patches\\sewingkit_recipe.json",
+              "ToolTip": "D:\\Users\\Kastrom\\source\\repos\\MiniSewingFix\\MiniSewingFix\\MiniSewingFix\\assets\\minisewingfix\\patches\\sewingkit_recipe.json*",
+              "RelativeToolTip": "MiniSewingFix\\MiniSewingFix\\assets\\minisewingfix\\patches\\sewingkit_recipe.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T18:43:20.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "modinfo.json",
               "DocumentMoniker": "D:\\Users\\Kastrom\\source\\repos\\MiniSewingFix\\MiniSewingFix\\MiniSewingFix\\modinfo.json",
               "RelativeDocumentMoniker": "MiniSewingFix\\MiniSewingFix\\modinfo.json",
               "ToolTip": "D:\\Users\\Kastrom\\source\\repos\\MiniSewingFix\\MiniSewingFix\\MiniSewingFix\\modinfo.json",
               "RelativeToolTip": "MiniSewingFix\\MiniSewingFix\\modinfo.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-24T01:00:02.874Z",
+              "WhenOpened": "2025-08-30T18:29:06.255Z",
               "EditorCaption": ""
             }
           ]

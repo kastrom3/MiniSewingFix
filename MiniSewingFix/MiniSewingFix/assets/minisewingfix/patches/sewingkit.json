@@ -1,18 +1,25 @@
 [
 	{
 		"file": "game:itemtypes/resource/sewingkit",
-		"op": "add",
-		"path": "/",
-		"value": { "class": "ItemClothingRepairKit" }
+		"op": "remove",
+		"path": "/attributes/clothingRepairStrength"
 	},
 	{
-		"file": "game:itemtypes/resource/sewingkit",
+		"file": "game:itemtypes/resource/cloth",
 		"op": "replace",
-		"path": "/attributes",
-		"value": {
-			"clothingRepairStrength": 0.3,
-			"displaycaseable": true,
-			"shelvable": true
-		}
+		"path": "/attributes/clothingRepairStrength",
+		"value": 0.3
+	},
+	{
+		"file": "game:blocktypes/cloth/linen",
+		"op": "replace",
+		"path": "/attributes/clothingRepairStrength",
+		"value": 0.3
+	},
+	{
+		"file": "game:itemtypes/resource/flaxtwine",
+		"op": "replace",
+		"path": "/attributes/clothingRepairStrength",
+		"value": 0.06
 	}
 ]

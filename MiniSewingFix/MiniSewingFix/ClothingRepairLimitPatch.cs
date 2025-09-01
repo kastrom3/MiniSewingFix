@@ -7,6 +7,7 @@ using Vintagestory.API.Common.Entities;
 using Vintagestory.API.Config;
 using Vintagestory.API.Server;
 using Vintagestory.GameContent;
+using static MiniSewingFix.Lib.ItemChecks;
 
 namespace MiniSewingFix
 {
@@ -23,60 +24,74 @@ namespace MiniSewingFix
         static bool Prefix(ItemStackMergeOperation op, ItemWearable __instance)
         {
             IPlayer player = op.ActingPlayer;
-            if (player == null) return true;
 
-            float currentCondition = op.SinkSlot.Itemstack.Attributes.GetFloat("condition");
-            bool hasClothierTrait = CheckClothierTrait(player, Api);
-
-            // 1. Проверяем, это попытка ремонта?
-            if (op.CurrentPriority == EnumMergePriority.DirectMerge)
+            if (HasKit(player))
             {
-                float repairStrength = op.SourceSlot.Itemstack?.ItemAttributes?["clothingRepairStrength"].AsFloat() ?? 0f;
-                bool isRepairAttempt = (repairStrength > 0f && !op.SinkSlot.Empty && currentCondition < 1f);
+                if (player == null) return true;
 
-                if (isRepairAttempt)
+                float currentCondition = op.SinkSlot.Itemstack.Attributes.GetFloat("condition");
+                bool hasClothierTrait = CheckClothierTrait(player, Api);
+
+                // 1. Проверяем, это попытка ремонта?
+                if (op.CurrentPriority == EnumMergePriority.DirectMerge)
                 {
-                    // 2. Если у игрока нет черты Портного, обрабатываем по-своему
-                    if (!hasClothierTrait)
+                    float repairStrength = op.SourceSlot.Itemstack?.ItemAttributes?["clothingRepairStrength"].AsFloat() ?? 0f;
+                    bool isRepairAttempt = (repairStrength > 0f && !op.SinkSlot.Empty && currentCondition < 1f);
+
+                    if (isRepairAttempt)
                     {
-                        // 3. Проверяем лимит в 60%
-                        if (currentCondition >= 0.6f)
+                        // 2. Если у игрока нет черты Портного, обрабатываем по-своему
+                        if (!hasClothierTrait)
                         {
-                            return false; // Отменяем стандартный ремонт
+                            // 3. Проверяем лимит в 60%
+                            if (currentCondition >= 0.6f)
+                            {
+                                return false; // Отменяем стандартный ремонт
+                            }
+
+                            // 4. ЗАРАНЕЕ определяем, будет ли поломка
+                            bool willBreakdown = (currentCondition > 0f && random.NextDouble() < 0.1f);
+
+                            if (willBreakdown)
+                            {
+                                // ЛОГИКА ПОЛОМКИ
+                                float damage = (float)(random.NextDouble() * 0.2 + 0.1) * currentCondition;
+                                float newCondition = Math.Max(0f, currentCondition - damage);
+                                __instance.ChangeCondition(op.SinkSlot, newCondition - currentCondition);
+
+                                op.SourceSlot.TakeOut(1); // Используем ресурс
+                                DamageSewingKit(player, repairStrength); // Тратим прочность sewing kit
+
+                                player.Entity.World.PlaySoundAt(new AssetLocation("sounds/effect/clothrip"), player.Entity, null, randomizePitch: true, 16f, 0.5f);
+
+                                return false; // Полностью отменяем стандартный ремонт
+                            }
+                            else
+                            {
+                                // ЛОГИКА ОГРАНИЧЕННОГО РЕМОНТА
+                                float effectiveRepair = Math.Min(repairStrength, 0.6f - currentCondition);
+                                __instance.ChangeCondition(op.SinkSlot, effectiveRepair);
+
+                                op.SourceSlot.TakeOut(1); // Используем ресурс
+                                DamageSewingKit(player, repairStrength); // Тратим прочность sewing kit
+
+                                player.Entity.World.PlaySoundAt(new AssetLocation("sounds/player/clothrepair"), player.Entity, null, randomizePitch: true, 16f, 0.5f);
+
+                                return false; // Отменяем стандартный ремонт
+                            }
                         }
-                        // 4. Если в рамках лимита, проверяем 10% шанс поломки
-                        if (random.NextDouble() < 0.1 && currentCondition > 0f)
+                        else
                         {
-                            // ЛОГИКА ПОЛОМКИ
-                            float damage = (float)(random.NextDouble() * 0.2 + 0.1) * currentCondition;
-                            float newCondition = Math.Max(0f, currentCondition - damage);
-                            __instance.ChangeCondition(op.SinkSlot, newCondition - currentCondition);
-
-                            op.SourceSlot.TakeOut(1); // Используем ресурс
-
-                            player.Entity.World.PlaySoundAt(new AssetLocation("sounds/effect/clothrip"), player.Entity, null, randomizePitch: true, 16f, 0.5f); //Воспроизводим звук поломки
-
-                            return false; // Полностью отменяем стандартный ремонт
-                        }
-                        // 5.  Если поломка не произошла, чиним до лимита
-                        if (currentCondition + repairStrength > 0.6f)
-                        {
-                            // ЛОГИКА ОГРАНИЧЕННОГО РЕМОНТА
-                            float effectiveRepair = 0.6f - currentCondition;
-                            __instance.ChangeCondition(op.SinkSlot, effectiveRepair);
-
-                            op.SourceSlot.TakeOut(1); // Используем ресурс
-
-                            player.Entity.World.PlaySoundAt(new AssetLocation("sounds/player/clothrepair"), player.Entity, null, randomizePitch: true, 16f, 0.5f); //Воспроизводим звук починки
-
-                            return false; // Отменяем стандартный ремонт, т.к. мы его уже сделали
+                            // 6. Если у игрока есть черта Портного, позволяем стандартный ремонт
+                            DamageSewingKit(player, repairStrength);
+                            player.Entity.World.PlaySoundAt(new AssetLocation("sounds/player/clothrepair"), player.Entity, null, randomizePitch: true, 16f, 0.5f);
+                            return true;
                         }
                     }
                 }
+                return false;
             }
-            // 6. Если у игрока есть черта или ремонт в пределах нормы, позволяем игре сделать всё самой
-            player.Entity.World.PlaySoundAt(new AssetLocation("sounds/player/clothrepair"), player.Entity, null, randomizePitch: true, 16f, 0.5f); //Воспроизводим звук починки
-            return true;
+            return false;
         }
 
         // Проверка наличия черты через систему персонажей
@@ -98,6 +113,40 @@ namespace MiniSewingFix
             }
 
             return false;
+        }
+
+        // Метод для траты прочности sewing kit
+        private static void DamageSewingKit(IPlayer player, float repairStrength)
+        {
+            if (player == null) return;
+
+            // Ищем sewing kit во всём инвентаре
+            foreach (ItemSlot slot in player.InventoryManager.GetHotbarInventory())
+                if (slot.Itemstack != null)
+                    if (slot.Itemstack.Item != null)
+                        if (slot.Itemstack.Item.Code.FirstCodePart() == kitCode && slot.Itemstack.Item.Code.Domain == modDomain)
+                        {
+                            if (repairStrength > 0.4) // Если починка восстанавливает больше 40%
+                            {
+                                slot.Itemstack.Item.DamageItem(player.Entity.World, player.Entity, slot, 3); // Наносим урон sewingkit (3 единицы прочности)
+                            }
+                            else if(repairStrength > 0.15) // Если починка восстанавливает больше 15%
+                            {
+                                slot.Itemstack.Item.DamageItem(player.Entity.World, player.Entity, slot, 2); // Наносим урон sewingkit (2 единицы прочности)
+                            }
+                            else
+                            {
+                                slot.Itemstack.Item.DamageItem(player.Entity.World, player.Entity, slot, 1); // Наносим урон sewingkit (1 единицу прочности)
+                            }
+
+                            // Если предмет сломался, удаляем его
+                            if (slot.Itemstack?.Item == null || slot.Itemstack.StackSize == 0)
+                        {
+                            slot.Itemstack = null;
+                        }
+
+                        return; // Тратим прочность только одного sewing kit
+            }
         }
     }
 }

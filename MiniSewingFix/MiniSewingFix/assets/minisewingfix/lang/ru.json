@@ -1,4 +1,21 @@
 {
+    "game:item-handbooktext-sewingkit": "",
     "game:traitdesc-clothier": "эксклюзивные рецепты <a href=\"handbooksearch:\/\/Шато or пастух or оленевод or лунн or менестрел or судьб or кочевник or специями or кобальт or лазурн or до бедер or изящные брюки or высокие кожаные\">одежды<\/a>, и возможность полностью чинить одежду",
-    "game:item-handbooktext-sewingkit": "Может быть использован, чтобы починить одежду на 30%. Для этого, в инвентаре вашего персонажа, удерживайте набор курсором и щёлкните левой кнопкой мыши по предмету одежды или доспеху для починки. Без черты <font color=\"#84ff84\">Портной<\/font> максимальный уровень прочности починки одежды - 60%, с 10% шансом её повредить."
+    "minisewingfix:item-needle-bone": "Игла (кость)",
+    "minisewingfix:item-needle-tinbronze": "Игла (оловянная бронза)",
+    "minisewingfix:item-needle-bismuthbronze": "Игла (висмутовая бронза)",
+    "minisewingfix:item-needle-blackbronze": "Игла (чёрная бронза)",
+    "minisewingfix:item-needle-iron": "Игла (железо)",
+    "minisewingfix:item-needle-meteoriciron": "Игла (метеоритное железо)",
+    "minisewingfix:item-needle-steel": "Игла (сталь)",
+    "minisewingfix:item-sewingkit-bone": "Набор для шитья (кость)",
+    "minisewingfix:item-sewingkit-tinbronze": "Набор для шитья (оловянная бронза)",
+    "minisewingfix:item-sewingkit-bismuthbronze": "Набор для шитья (висмутовая бронза)",
+    "minisewingfix:item-sewingkit-blackbronze": "Набор для шитья (чёрная бронза)",
+    "minisewingfix:item-sewingkit-iron": "Набор для шитья (железо)",
+    "minisewingfix:item-sewingkit-meteoriciron": "Набор для шитья (метеоритное железо)",
+    "minisewingfix:item-sewingkit-steel": "Набор для шитья (сталь)",
+    "minisewingfix:itemdesc-sewingkit": "Используется для починки и создания одежды.",
+    "minisewingfix:item-handbooktext-sewingkit": "Может быть использован, чтобы починить одежду. Для этого, в инвентаре вашего персонажа, удерживайте льняной шпагат (6%) или ткань/полотно (30%) и щёлкните левой кнопкой мыши по предмету одежды для починки. При этом набор будет частично потрачен. Без черты <font color=\"#84ff84\">Портной<\/font> максимальный уровень прочности починки одежды - 60%, с 10% шансом её повредить.",
+    "minisewingfix:item-handbook-sewingkit": ""
 }

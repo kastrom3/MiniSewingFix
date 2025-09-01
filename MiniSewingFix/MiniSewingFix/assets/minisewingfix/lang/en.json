@@ -1,5 +1,21 @@
 {
-    "game:traitdesc-clothier": "Exclusive craftable <a href=\"handbooksearch://chateau or pastoral or reindeer or moon or minstrel or fortune or nomad or spice or cobalt or azure or thigh-high or fine trousers or high leather\">clothes, and the ability to completely repair clothing</a>",
-    "game:item-handbooktext-sewingkit": "Can be used to repair clothing by 30%. Holding the kit with your mouse pointer, <hk>leftmouse</hk> click on the clothing or armor to be repaired, in your Character inventory. Without the <font color=\"#84ff84\">• Tailor <\/font> trait, the maximum durability of clothing repair is 60%, with a 10% chance of damaging it",
-    "
+    "game:item-handbooktext-sewingkit": "",
+    "game:traitdesc-clothier": "эксклюзивные рецепты <a href=\"handbooksearch:\/\/Шато or пастух or оленевод or лунн or менестрел or судьб or кочевник or специями or кобальт or лазурн or до бедер or изящные брюки or высокие кожаные\">одежды<\/a>, и возможность полностью чинить одежду",
+    "minisewingfix:item-needle-bone": "Needle (Bone)",
+    "minisewingfix:item-needle-tinbronze": "Needle (Tin bronze)",
+    "minisewingfix:item-needle-bismuthbronze": "Needle (Bismuth bronze)",
+    "minisewingfix:item-needle-blackbronze": "Needle (Black bronze)",
+    "minisewingfix:item-needle-iron": "Needle (Iron)",
+    "minisewingfix:item-needle-meteoriciron": "Needle (Meteoric iron)",
+    "minisewingfix:item-needle-steel": "Needle (Steel)",
+    "minisewingfix:item-sewingkit-bone": "Sewing kit (Bone)",
+    "minisewingfix:item-sewingkit-tinbronze": "Sewing kit (Tin bronze)",
+    "minisewingfix:item-sewingkit-bismuthbronze": "Sewing kit (Bismuth bronze)",
+    "minisewingfix:item-sewingkit-blackbronze": "Sewing kit (Black bronze)",
+    "minisewingfix:item-sewingkit-iron": "Sewing kit (Iron)",
+    "minisewingfix:item-sewingkit-meteoriciron": "Sewing kit (Meteoric iron)",
+    "minisewingfix:item-sewingkit-steel": "Sewing kit (Steel)",
+    "minisewingfix:itemdesc-sewingkit": "Used for repairs and making new clothes.",
+    "minisewingfix:item-handbooktext-sewingkit": "Can be used to repair clothing. To do this, in your character's inventory, hold Linen Twine (6%) or Cloth/Canvas (30%) and left-click on the clothing item to repair. This will partially consume the kit. Without the <font color=\"#84ff84\">• Tailor <\/font> trait, the maximum durability of clothing repair is 60%, with a 10% chance of damaging it",
+    "minisewingfix:item-handbook-sewingkit": ""
 }
