@@ -5,7 +5,7 @@
 		"file": "game:recipes/grid/armor/gambeson",
 		"op": "add",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/armor/gambeson",
@@ -17,7 +17,7 @@
 		"file": "game:recipes/grid/armor/gambeson",
 		"op": "add",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 	},
 	{
 		"file": "game:recipes/grid/armor/gambeson",
@@ -42,13 +42,13 @@
 		"file": "game:recipes/grid/armor/tailoredgambeson",
 		"op": "replace",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/armor/tailoredgambeson",
 		"op": "replace",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 	},
 	{
 		"file": "game:recipes/grid/armor/tailoredgambeson",
@@ -61,7 +61,7 @@
 		"file": "game:recipes/grid/armor/jerkin",
 		"op": "add",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 14 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 	},
 	{
 		"file": "game:recipes/grid/armor/jerkin",
@@ -73,7 +73,7 @@
 		"file": "game:recipes/grid/armor/jerkin",
 		"op": "add",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/armor/jerkin",
@@ -81,138 +81,181 @@
 		"path": "/1/ingredientPattern",
 		"value": "QLQ,QSQ,Q_Q"
 	},
+	// Armor Leather
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "add",
+		"path": "/0/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
+	},
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "replace",
+		"path": "/0/ingredientPattern",
+		"value": "LKL,KSK"
+	},
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "add",
+		"path": "/1/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 15 }
+	},
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "add",
+		"path": "/1/ingredients/N",
+		"value": { "type": "item", "code": "leather-normal-plain", "quantity": 4 }
+	},
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "replace",
+		"path": "/1/ingredientPattern",
+		"value": "LTL,MMM,NSN"
+	},
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "add",
+		"path": "/2/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+	},
+	{
+		"file": "game:recipes/grid/armor/leather",
+		"op": "replace",
+		"path": "/2/ingredientPattern",
+		"value": "LKL,LTL,KSK"
+	},
 	// Shield
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/7/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/8/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/9/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/10/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/11/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/12/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/13/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/14/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/15/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/16/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/17/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/20/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/21/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/22/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/23/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/24/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/25/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/26/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/27/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/28/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/29/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/tool/shield",
 		"op": "replace",
 		"path": "/30/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	// Clothes
 	{
@@ -221,7 +264,7 @@
 		"path": "/0/ingredients",
 		"value": {
 			"C": { "type": "item", "code": "cloth-plain", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -242,7 +285,7 @@
 		"path": "/1/ingredients",
 		"value": {
 			"C": { "type": "item", "code": "cloth-plain", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -282,37 +325,37 @@
 		"file": "game:recipes/grid/clothes/plain",
 		"op": "replace",
 		"path": "/3/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/plain",
 		"op": "replace",
 		"path": "/4/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/plain",
 		"op": "replace",
 		"path": "/5/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/plain",
 		"op": "replace",
 		"path": "/6/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/plain",
 		"op": "replace",
 		"path": "/7/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 20 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 15 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/plain",
 		"op": "replace",
 		"path": "/8/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 20 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 15 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/plain",
@@ -344,7 +387,7 @@
 		"value": {
 			"P": { "type": "item", "code": "cloth-plain", "quantity": 1 },
 			"R": { "type": "item", "code": "cloth-red", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 		}
 	},
 	{
@@ -363,37 +406,37 @@
 		"file": "game:recipes/grid/clothes/red",
 		"op": "replace",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/red",
 		"op": "replace",
 		"path": "/2/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/red",
 		"op": "replace",
 		"path": "/3/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/red",
 		"op": "replace",
 		"path": "/4/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 14 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/red",
 		"op": "replace",
 		"path": "/5/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/red",
 		"op": "replace",
 		"path": "/6/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/red",
@@ -406,19 +449,19 @@
 		"file": "game:recipes/grid/clothes/purple",
 		"op": "replace",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/purple",
 		"op": "replace",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/purple",
 		"op": "replace",
 		"path": "/2/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	// Pink Clothes
 	{
@@ -427,7 +470,7 @@
 		"path": "/0/ingredients",
 		"value": {
 			"P": { "type": "item", "code": "cloth-pink", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -440,13 +483,13 @@
 		"file": "game:recipes/grid/clothes/pink",
 		"op": "replace",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 20 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 15 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/pink",
 		"op": "replace",
 		"path": "/2/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 20 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 15 }
 	},
 	// Green Clothes
 	{
@@ -455,7 +498,7 @@
 		"path": "/0/ingredients",
 		"value": {
 			"G": { "type": "item", "code": "cloth-green", "quantity": 2 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 16 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
 		}
 	},
 	{
@@ -468,25 +511,25 @@
 		"file": "game:recipes/grid/clothes/green",
 		"op": "replace",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/green",
 		"op": "replace",
 		"path": "/2/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 16 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/green",
 		"op": "replace",
 		"path": "/3/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/green",
 		"op": "replace",
 		"path": "/4/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/green",
@@ -516,7 +559,7 @@
 		"path": "/1/ingredients",
 		"value": {
 			"B": { "type": "item", "code": "cloth-blue", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -531,7 +574,7 @@
 		"path": "/2/ingredients",
 		"value": {
 			"B": { "type": "item", "code": "cloth-blue", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -544,13 +587,13 @@
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/3/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/4/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/blue",
@@ -562,25 +605,25 @@
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/6/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/7/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/8/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/9/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/blue",
@@ -592,20 +635,20 @@
 		"file": "game:recipes/grid/clothes/blue",
 		"op": "replace",
 		"path": "/11/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	// Black Clothes
 	{
 		"file": "game:recipes/grid/clothes/black",
 		"op": "replace",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/black",
 		"op": "replace",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/black",
@@ -620,7 +663,7 @@
 		"path": "/0/ingredients",
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -635,7 +678,7 @@
 		"path": "/1/ingredients",
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 		}
 	},
 	{
@@ -651,7 +694,7 @@
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
 			"C": { "type": "item", "code": "cloth-blue", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -667,7 +710,7 @@
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
 			"H": { "type": "item", "code": "hide-raw-*", "allowedVariants": ["medium", "large", "huge"] },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 		}
 	},
 	{
@@ -683,7 +726,7 @@
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
 			"H": { "type": "item", "code": "hide-raw-small", "quantity": 2 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
 		}
 	},
 	{
@@ -698,7 +741,7 @@
 		"path": "/5/ingredients",
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -714,7 +757,7 @@
 		"value": {
 			"B": { "type": "item", "code": "cloth-brown", "quantity": 1 },
 			"C": { "type": "item", "code": "cloth-blue", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 8 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -748,7 +791,7 @@
 		"value": {
 			"O": { "type": "item", "code": "cloth-orange", "quantity": 1 },
 			"Y": { "type": "item", "code": "cloth-yellow", "quantity": 1 },
-			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+			"S": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 		}
 	},
 	{
@@ -894,7 +937,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/8/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -906,7 +949,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/9/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -918,7 +961,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/10/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -936,7 +979,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/11/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -948,7 +991,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/12/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -960,7 +1003,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/13/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -984,7 +1027,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/14/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -996,7 +1039,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/15/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1014,7 +1057,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/16/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1026,7 +1069,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/17/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1050,7 +1093,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/18/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1062,7 +1105,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/19/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1080,7 +1123,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/20/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1092,7 +1135,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/21/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 10 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1110,7 +1153,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/22/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1122,7 +1165,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/23/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1134,7 +1177,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/24/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1152,7 +1195,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/25/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1164,7 +1207,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/26/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1176,7 +1219,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/27/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1194,7 +1237,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/28/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1212,7 +1255,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/29/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1230,7 +1273,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/30/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1248,7 +1291,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/31/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1266,7 +1309,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/32/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1284,7 +1327,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/33/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1302,7 +1345,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/34/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1320,7 +1363,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/35/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1338,7 +1381,7 @@
 		"file": "game:recipes/grid/clothes/hide",
 		"op": "add",
 		"path": "/36/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 5 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/hide",
@@ -1357,7 +1400,7 @@
 		"file": "game:recipes/grid/clothes/leather",
 		"op": "add",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 5 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/leather",
@@ -1369,7 +1412,7 @@
 		"file": "game:recipes/grid/clothes/leather",
 		"op": "add",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 5 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/leather",
@@ -1417,7 +1460,7 @@
 		"file": "game:recipes/grid/clothes/leather",
 		"op": "add",
 		"path": "/4/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/leather",
@@ -1447,7 +1490,7 @@
 		"file": "game:recipes/grid/clothes/leather",
 		"op": "add",
 		"path": "/6/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 5 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/leather",
@@ -1459,7 +1502,7 @@
 		"file": "game:recipes/grid/clothes/leather",
 		"op": "add",
 		"path": "/7/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 5 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/clothes/leather",
@@ -1516,7 +1559,7 @@
 		"file": "game:recipes/grid/miningbag",
 		"op": "add",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/miningbag",
@@ -1528,7 +1571,7 @@
 		"file": "game:recipes/grid/miningbag",
 		"op": "add",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 4 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
 	},
 	{
 		"file": "game:recipes/grid/miningbag",
@@ -1545,20 +1588,20 @@
 	{
 		"file": "game:recipes/grid/miningbag",
 		"op": "add",
-		"path": "/2/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
+		"path": "/2/ingredients/С",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 18 }
 	},
 	{
 		"file": "game:recipes/grid/miningbag",
 		"op": "replace",
 		"path": "/2/ingredientPattern",
-		"value": "ST_,PLP,SSS"
+		"value": "СT_,PLP,SSS"
 	},
 	{
 		"file": "game:recipes/grid/backpack",
 		"op": "add",
 		"path": "/0/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 16 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
 	},
 	{
 		"file": "game:recipes/grid/backpack",
@@ -1570,12 +1613,453 @@
 		"file": "game:recipes/grid/backpack",
 		"op": "add",
 		"path": "/1/ingredients/S",
-		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 20 }
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 18 }
 	},
 	{
 		"file": "game:recipes/grid/backpack",
 		"op": "replace",
 		"path": "/1/ingredientPattern",
 		"value": "LS,LL,LL"
+	},
+	// Elk
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/0/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 1 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/0/ingredientPattern",
+		"value": "LS,N_"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/0/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/1/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 2 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/1/ingredientPattern",
+		"value": "LNL,_S_"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/1/height",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/2/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/2/ingredientPattern",
+		"value": "LL,NN,S_"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/2/height",
+		"value": 3
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/3/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 2 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/3/ingredientPattern",
+		"value": "_LS,_N_,_N_"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/4/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 21 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/4/ingredients/M/quantity",
+		"value": 4
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/4/ingredientPattern",
+		"value": "MMM,LNL,_S_"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/4/height",
+		"value": 3
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/5/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 21 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/5/ingredients/M/quantity",
+		"value": 4
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/5/ingredients/N/quantity",
+		"value": 4
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/5/ingredientPattern",
+		"value": "LSL,MMM,LNL"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/6/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 21 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/6/ingredients/M/quantity",
+		"value": 4
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/6/ingredients/N/quantity",
+		"value": 4
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/6/ingredientPattern",
+		"value": "LSL,MMM,LNL"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/7/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/7/ingredientPattern",
+		"value": "LLL,LSL,LNL"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/8/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/8/ingredientPattern",
+		"value": "LNL,LSL,LLL"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/9/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 9 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/9/ingredientPattern",
+		"value": "_SM,LLL"
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "add",
+		"path": "/10/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 12 }
+	},
+	{
+		"file": "game:recipes/grid/tack",
+		"op": "replace",
+		"path": "/10/ingredientPattern",
+		"value": "_SM,LLL"
+	},
+	// Glider
+	{
+		"file": "game:recipes/grid/glider",
+		"op": "add",
+		"path": "/ingredients/K",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 6 }
+	},
+	{
+		"file": "game:recipes/grid/glider",
+		"op": "replace",
+		"path": "/ingredients/S/quantity",
+		"value": 3
+	},
+	{
+		"file": "game:recipes/grid/glider",
+		"op": "replace",
+		"path": "/ingredientPattern",
+		"value": "SKS,CPC,GLG"
+	},
+	// Books
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/0/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/0/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/0/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/1/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/1/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/1/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/2/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/2/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/2/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/3/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/3/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/3/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/4/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/4/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/4/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/5/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/5/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/5/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/6/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/6/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/6/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/7/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/7/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/7/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/8/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/8/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/8/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/9/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/9/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/9/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/10/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/10/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/10/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/11/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/11/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/11/ingredientPattern",
+		"value": "L_,PS,M_"
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "add",
+		"path": "/12/ingredients/S",
+		"value": { "type": "item", "code": "minisewingfix:sewingkit-*", "isTool": true, "toolDurabilityCost": 3 }
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/12/width",
+		"value": 2
+	},
+	{
+		"file": "game:recipes/grid/books",
+		"op": "replace",
+		"path": "/12/ingredientPattern",
+		"value": "L_,PS,M_"
 	}
 ]

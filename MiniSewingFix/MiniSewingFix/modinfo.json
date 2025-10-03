@@ -6,7 +6,7 @@
         "Kastrom3"
     ],
     "description": "Reworks the use of Sewing kit",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "dependencies": {
         "game": "1.21.0"
     }
